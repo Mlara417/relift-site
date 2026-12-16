@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0E1721">
+  <meta name="color-scheme" content="dark">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="How Relift handles workout records, usage analytics, diagnostic information and privacy requests.">
+  <link rel="icon" type="image/png" sizes="48x48" href="./favicon.png">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="stylesheet" href="./styles.css">
+  <title>Privacy Policy | Relift</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header shell">
+    <a class="wordmark" href="./" aria-label="Relift home"><img src="./relift-wordmark-reversed.svg" alt="" width="892" height="252"></a>
+    <a href="./">Home</a>
+  </header>
+  <main id="main" class="shell policy">
+    <h1>Privacy Policy</h1>
+    <p class="policy-draft"><strong>Draft — not yet effective.</strong> Before publishing, confirm the exact release configuration, operator identity, legal review, retention and effective date. This draft describes the proposed public iOS release, not verified current beta behavior.</p>
+
+    <p>Relift is a strength-training app that stores your workout records on your device. This policy explains what we store, what information may leave your device, how we use it, and how you can contact us about your privacy.</p>
+
+    <h2>Workout records on your device</h2>
+    <p>Your workouts, exercise and routine names, training preferences, recorded weights and repetitions, workout history, and any training notes you enter are stored in Relift’s local app storage. Relift does not require an account or sync your workout database to our servers. These records are used to provide your workouts and progress.</p>
+    <p>Your operating system may include app data in device backups or transfers, depending on your device settings and the applicable backup service. Relift does not provide a cloud backup or guarantee that you can recover workouts after loss of your device or app data.</p>
+
+    <h2>Optional app analytics</h2>
+    <p>In builds where analytics is supported, you can choose to share product usage information through Google Analytics for Firebase (GA4). This helps Relift understand whether people can get started, find features and complete app workflows. Choosing not to share analytics does not prevent you from using Relift.</p>
+    <p>If enabled, we send coarse events such as app and screen interactions, routine creation and activation, workout start and completion milestones, rest timer use, measurement categories and workflow outcomes. These may reveal that an installation uses workout-related features. We do not include entered routine or exercise names, raw workout records, exact weights or repetitions, notes, precise scheduled dates, contact details or other free text in those events.</p>
+    <p>The SDK also processes app and device information such as app version and build, operating system, device model, language, app lifecycle and session activity, event timestamps, and pseudonymous app-instance identifiers. Google may derive general location from network information. These identifiers distinguish installations, not named Relift accounts, and are not a guarantee of anonymity. Relift does not use them to track you across other apps for advertising.</p>
+    <p>Analytics is intended to start off for new users in supported builds until you choose to turn it on. You can change your choice in Profile under About. Turning it off stops Relift from submitting new product analytics; it does not erase data already received. Data already queued or in transit may still be processed. We do not use analytics for personalized advertising, and do not sell your information.</p>
+    <p>Google operates the analytics service and may process the data on infrastructure in different countries. See <a href="https://policies.google.com/technologies/partner-sites">how Google handles information from apps that use its services</a> and <a href="https://firebase.google.com/support/privacy/">Firebase privacy information</a>.</p>
+    <p><strong>Pending release review:</strong> confirm actual GA4 detailed event and identifier retention and whether the retention period refreshes with activity. Standard GA4 supports two- or fourteen-month detailed retention; aggregated reports are subject to different retention behavior.</p>
+
+    <h2>Crash reports and diagnostics</h2>
+    <p><strong>Pending release review:</strong> automatic Firebase Crashlytics reporting is proposed separately from optional product analytics. The exact collection default, any independent choice, queued-report behavior and diagnostic fields must be confirmed before this policy becomes effective.</p>
+    <p>Crash reporting helps Relift find and fix failures. If enabled in the release build, Firebase Crashlytics can process crash stack traces, app and operating system versions, device details, timestamps and pseudonymous installation identifiers. Depending on the implementation, reports may contain technical application state, error information and event breadcrumbs. We do not intentionally attach your workout history, entered names, notes or raw training values to diagnostic reports.</p>
+    <p>Crashlytics documentation describes keeping crash traces and related identifiers for 90 days before beginning removal from its systems. Google processes diagnostic and supporting Firebase installation data on its infrastructure in different countries. Firebase and Analytics identifiers and retention are not necessarily the same.</p>
+    <p>Apple may also provide usage information and app crash reports through the App Store and TestFlight. These reports are separate from Relift’s optional analytics setting. For App Store users, sharing depends on applicable Apple settings; TestFlight crash reports are shared with the app developer regardless of device analytics-sharing preferences. See <a href="https://www.apple.com/legal/privacy/">Apple’s privacy information</a>.</p>
+
+    <h2>Website and contacting us</h2>
+    <p>This website is hosted by GitHub Pages. Relift does not add website analytics, advertising cookies or tracking scripts. GitHub may record network information such as visitor IP addresses for security, as explained in its <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a>.</p>
+    <p>If you email us, we receive your email address, message and any materials you choose to include. We use that information to respond, resolve issues and improve the app. Please do not send workout logs or other sensitive information unless it is needed and you choose to do so. We restrict access to the people responsible for handling support and privacy requests.</p>
+    <p><strong>Pending release review:</strong> confirm the support provider, retention schedule and access controls.</p>
+
+    <h2>How we protect and share information</h2>
+    <p>We aim to limit the information collected to what is needed for the purposes above. We limit administrative access, use service providers to operate the described services, and may disclose information when required by law. No security method is perfect. Protect your phone and backups using the security options provided by your device.</p>
+
+    <h2>Your choices and data requests</h2>
+    <ul>
+      <li>Change optional analytics in Profile. Apple platform diagnostics are managed separately.</li>
+      <li>Your training records are stored locally. If you delete Relift from your device, local app data may be lost; offloading an app may retain its documents. Backups and device-transfer copies may remain. Do not delete the app unless you are comfortable losing your records. Relift cannot recover them from a Relift cloud account.</li>
+      <li>You can contact us about access, correction, deletion, withdrawal of consent or other applicable data rights. We will assess the request and explain the options and limitations. With no Relift account, we may not be able to reliably match a particular person to pseudonymous analytics or crash data. Removing the app or turning off analytics does not automatically delete information already sent to providers.</li>
+    </ul>
+
+    <h2>Contact and changes</h2>
+    <p>For privacy questions or data requests, contact Relift at <a href="mailto:hello@relift.fit">hello@relift.fit</a>.</p>
+    <p>If our data practices change, we will update this policy and communicate material changes or obtain a new choice where needed.</p>
+    <p><strong>Effective date:</strong> pending release approval.</p>
+  </main>
+  <footer class="site-footer shell">
+    <a class="wordmark footer-wordmark" href="./" aria-label="Relift home"><img src="./relift-wordmark-reversed.svg" alt="" width="892" height="252"></a>
+    <a href="mailto:hello@relift.fit">Contact Relift</a>
+  </footer>
+</body>
+</html>
