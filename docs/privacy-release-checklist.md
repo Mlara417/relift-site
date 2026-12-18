@@ -8,13 +8,13 @@ Tracks [relift#583](https://github.com/Mlara417/relift/issues/583), with [#578](
 
 | Owner | Evidence required | Status |
 | --- | --- | --- |
-| Moses | Legal operator/controller name and required contact details; launch jurisdictions and age scope; counsel review for data/fitness privacy obligations (including whether a separate consumer-health disclosure is required); effective date | Pending |
+| Moses | Confirm legal sufficiency of operator/controller name and required contact details; launch jurisdictions and age scope; counsel review for data/fitness privacy obligations (including whether a separate consumer-health disclosure is required); effective date | Operator name specified by Moses: Relift; remainder pending |
 | Moses | Signed iOS build version, build number, commit, EAS profile, channel, Firebase SDK/configuration and approved project; first launch before choice and cold restart network evidence | Pending |
 | Moses | Exact approved explicit/automatic analytics event inventory including event parameters, coarse fitness events, SDK identifiers/device/location metadata and destinations; review against Apple and Google terms; App Store labels including Fitness if applicable | Pending |
 | Moses | GA4 production retention setting and reset on new activity, deletion behavior, advertising signals/linking/personalization, access roles, data-sharing and processing restrictions; equivalent privacy protection for vendor handling | Pending |
 | Moses | Firebase Core/Installations startup, IDs, IP/network metadata, recipients, retention and deletion; confirm supporting services even with analytics off | Pending |
 | Moses | Crashlytics release approval/configuration, diagnostic defaults/any independent choice, native cached reports, bounded JS/non-fatal categories and actual breadcrumbs/error fields, retention of reports and associated installation data; separate Apple platform reporting and TestFlight; actual symbolicated device evidence | Pending ([app PR #617](https://github.com/Mlara417/relift/pull/617) is draft) |
-| Josh / Moses | Confirm monitored email receipt/reply, actual email provider, mailbox/admin access, category-specific retention and deletion incl. backups/legal holds, processor protection and request verification/fulfillment procedure | Monitoring and initial reply within one business day confirmed; other items pending |
+| Josh / Moses | Confirm monitored email receipt/reply, Zoho Mail mailbox/admin access and enforcement of the selected two-month retention from receipt (including backups, deletion, lawful exceptions and request records), processor protection and request verification/fulfillment procedure | Moses confirmed Zoho Mail, two months from receipt, monitored inbox and one-business-day initial reply target; implementation and remaining verification pending |
 | Moses | GitHub Pages hosting/logging and third-party protections; any additional website services; verify the production policy and App Store Connect answers/privacy manifests against exact build and provider settings | Pending |
 
 ## Analytics and diagnostics decision
@@ -28,7 +28,7 @@ Tracks [relift#583](https://github.com/Mlara417/relift/issues/583), with [#578](
 
 ## Support and user requests
 
-Josh monitors `hello@relift.fit`; one business day is an **initial response target**, not a resolution deadline.
+Moses confirmed that Relift is the operator, Josh monitors `hello@relift.fit` through Zoho Mail, and support/privacy-request emails are to be retained for **two months from receipt**. One business day is an **initial response target**, not a resolution deadline. Verify Zoho configuration or an approved manual deletion procedure, administrative access, backup behavior and lawful exceptions; do not claim the retention rule is already enforced. Counsel/owners should reconcile active requests and any required request records with the selected mailbox retention period and applicable deadlines.
 
 Proposed operating procedure (confirm with Josh and legal review before publishing as a commitment):
 
@@ -40,7 +40,7 @@ Proposed operating procedure (confirm with Josh and legal review before publishi
 
 ## Publication checklist
 
-- [ ] Record all evidence above and counsel/operator approval. Replace draft/operator/retention placeholders with factual disclosures; remove unshipped services from current-release claims, add accurate consent/withdrawal and third-party protections, effective date and any required additional disclosures.
+- [ ] Record all evidence above and counsel/operator approval. Replace draft and remaining unverified operator/retention details with factual disclosures; remove unshipped services from current-release claims, add accurate consent/withdrawal and third-party protections, effective date and any required additional disclosures.
 - [ ] Merge site PR #4 first. PR #3 is stacked on its branch to preserve shared navigation, styling and support links; after #4 merges, retarget #3 to main and re-check the diff (if #4 was squash-merged, reconcile its history/content without losing either feature).
 - [ ] On the actual integrated version, confirm 320/390/tablet/desktop, 200% text, keyboard and VoiceOver/iOS Safari; check home/support/policy links and visible focus.
 - [ ] Remove draft notice and noindex only on approved effective policy; then merge/deploy. Verify logged-out HTTPS at `https://relift.fit/privacy.html` and website navigation.
@@ -53,3 +53,4 @@ Proposed operating procedure (confirm with Josh and legal review before publishi
 - [Google Analytics data retention](https://support.google.com/analytics/answer/7667196)
 - [Google Analytics terms](https://marketingplatform.google.com/about/analytics/terms/us/)
 - [Firebase privacy and security](https://firebase.google.com/support/privacy/)
+- [Zoho privacy policy](https://www.zoho.com/privacy.html)
