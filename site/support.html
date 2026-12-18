@@ -19,15 +19,20 @@
     <a class="wordmark" href="./" aria-label="Relift home"><img src="./relift-wordmark-reversed.svg" alt="" width="892" height="252"></a>
     <a class="support-home" href="./">Back to home</a>
   </header>
-  <main id="main" class="shell support-page">
+  <main id="main" class="shell support-page" tabindex="-1">
     <h1>Help &amp; feedback</h1>
-    <p class="support-intro">Have a question, run into a problem, or have an idea for Relift? Email us at <a href="mailto:hello@relift.fit">hello@relift.fit</a>. We aim to respond within one business day.</p>
+    <div class="support-intro">
+      <p>Choose a topic to open an email draft, or email us directly.</p>
+      <p class="support-contact"><a href="mailto:hello@relift.fit">hello@relift.fit</a></p>
+      <p>We aim to reply within one business day. No Relift account needed.</p>
+      <p>Review your draft before sending. Avoid sharing private workout records, personal notes or health information.</p>
+    </div>
     <section aria-labelledby="help-options">
       <h2 id="help-options">How can we help?</h2>
       <div class="support-options">
         <article>
           <h3><a href="mailto:hello@relift.fit?subject=Relift%3A%20Report%20a%20problem">Report a problem</a></h3>
-          <p>Tell us what happened, what you expected, and how to reproduce the issue if you can.</p>
+          <p>Tell us what happened, what you expected, and how to reproduce the issue if you can. You can optionally include your app version, build and operating system.</p>
         </article>
         <article>
           <h3><a href="mailto:hello@relift.fit?subject=Relift%3A%20Suggest%20an%20improvement">Suggest an improvement</a></h3>
@@ -40,15 +45,16 @@
       </div>
     </section>
     <section aria-labelledby="sending-feedback" class="support-notes">
-      <h2 id="sending-feedback">Before you send</h2>
-      <p>No Relift account is needed. In the app, open Profile → Help &amp; feedback. You can choose to include your app version, build and operating system to help us troubleshoot. Avoid including private workout records, personal notes or health information.</p>
-      <p>These email links open a draft in your email app. Review it before sending. If no draft opens or you are offline, copy the address above and send your message from your preferred email service when you can.</p>
+      <h2 id="sending-feedback">Can't open an email draft?</h2>
+      <p>If no draft opens or you are offline, copy <strong>hello@relift.fit</strong> and send your message from your preferred email service when you can.</p>
     </section>
   </main>
   <footer class="site-footer shell">
     <span class="wordmark footer-wordmark"><img src="./relift-wordmark-reversed.svg" alt="Relift" width="892" height="252"></span>
     <span>Strength training without the mental overhead.</span>
-    <a href="./">Relift home</a>
+    <nav class="footer-links" aria-label="Footer">
+      <a href="./">Relift home</a>
+    </nav>
   </footer>
 </body>
 </html>
