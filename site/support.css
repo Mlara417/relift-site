@@ -1,0 +1,20 @@
+.support-home { color: #c9d7e0; font-size: 14px; padding: 12px 0; }
+.support-page { max-width: 760px; padding: 48px 0 80px; }
+.support-page h1 { font-size: clamp(34px, 6vw, 58px); line-height: 1.12; letter-spacing: -.045em; margin-bottom: 20px; }
+.support-page h2 { font-size: clamp(22px, 4vw, 28px); line-height: 1.22; margin: 0 0 18px; }
+.support-page p { color: #c4d0da; font-size: 16px; line-height: 1.65; }
+.support-page a { color: #91dff7; text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
+.support-page a:hover, .support-home:hover { color: var(--cyan); }
+.support-intro { margin-bottom: 36px; }
+.support-options { border: 1px solid var(--border); background: #111e28; border-radius: 18px; }
+.support-options article { padding: 21px 24px; }
+.support-options article + article { border-top: 1px solid var(--border); }
+.support-options h3 { margin: 0; font-size: 19px; line-height: 1.35; }
+.support-options h3 a { display: inline-flex; align-items: center; min-height: 44px; }
+.support-options p { margin: 0; }
+.support-notes { margin-top: 36px; }
+.support-notes p:last-child { margin-bottom: 0; }
+@media (max-width: 560px) {
+  .support-page { padding: 24px 0 48px; }
+  .support-options article { padding: 15px 18px; }
+}
