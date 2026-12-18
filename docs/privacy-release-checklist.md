@@ -41,7 +41,7 @@ Proposed operating procedure (confirm with Josh and legal review before publishi
 ## Publication checklist
 
 - [ ] Record all evidence above and counsel/operator approval. Replace draft and remaining unverified operator/retention details with factual disclosures; remove unshipped services from current-release claims, add accurate consent/withdrawal and third-party protections, effective date and any required additional disclosures.
-- [ ] Merge site PR #4 first. PR #3 is stacked on its branch to preserve shared navigation, styling and support links; after #4 merges, retarget #3 to main and re-check the diff (if #4 was squash-merged, reconcile its history/content without losing either feature).
+- [x] Website PR #4 merged first. PR #3 is synchronized with main; recheck the privacy-only diff and verify integrated navigation before publication.
 - [ ] On the actual integrated version, confirm 320/390/tablet/desktop, 200% text, keyboard and VoiceOver/iOS Safari; check home/support/policy links and visible focus.
 - [ ] Remove draft notice and noindex only on approved effective policy; then merge/deploy. Verify logged-out HTTPS at `https://relift.fit/privacy.html` and website navigation.
 - [ ] Verify real inbox receipt and reply, in-app policy link, App Store Connect privacy URL and accurate privacy labels, consent/delete instructions, and exact iOS release candidate. Keep #583 open until verified.
