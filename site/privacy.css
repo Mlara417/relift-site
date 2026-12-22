@@ -1,0 +1,21 @@
+.policy-home { color: var(--text-navigation); font-size: .875rem; padding: 0 4px; }
+.policy { max-width: 760px; padding: 48px 0 80px; font-size: 1rem; line-height: 1.65; overflow-wrap: anywhere; }
+.policy h1 { font-size: 2.5rem; line-height: 1.15; margin-bottom: 12px; letter-spacing: -.035em; }
+.policy h2 { font-size: 1.5rem; line-height: 1.3; margin: 32px 0 12px; }
+.policy p, .policy li { color: var(--text-secondary); }
+.policy strong { color: var(--white); }
+.policy a { color: var(--text-link); text-decoration: underline; text-underline-offset: 3px; }
+.policy a:hover, .policy-home:hover { color: var(--cyan); }
+.policy .policy-contact { display: inline-flex; align-items: center; min-width: 44px; min-height: 44px; max-width: 100%; font-weight: 650; }
+.policy ul { padding-inline-start: 1.5em; }
+.policy li + li { margin-top: 12px; }
+.policy-date { margin-bottom: 16px; }
+.policy-draft { border: 1px solid var(--border); background: var(--surface-raised); border-radius: 12px; padding: 16px; margin-bottom: 24px; }
+.policy-intro { margin-bottom: 32px; }
+.policy-contact-label, .policy-email { margin-bottom: 0; }
+.policy > p:last-child { margin-bottom: 0; }
+@media (max-width: 560px) {
+  .policy { padding: 24px 0 48px; }
+  .policy h1 { font-size: 2rem; }
+  .policy h2 { margin-top: 28px; }
+}
